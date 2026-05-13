@@ -1,0 +1,15 @@
+repo.zip
+Screenshot *.png
+.uploads/
+
+__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+
+node_modules/
+dist/
+build/
+
+.env
+.env.*
